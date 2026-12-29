@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-29T04:07:52.919Z",
-  "checkedAtKst": "12. 29. 13:07",
+  "checkedAt": "2026-12-29T15:42:12.460Z",
+  "checkedAtKst": "12. 30. 24:42",
   "slowMs": 10000,
   "staleHours": 14,
   "summary": {
@@ -21,23 +21,23 @@
       "stages": {
         "pages": {
           "state": "ok",
-          "ms": 252,
+          "ms": 238,
           "detail": "HTTP 200"
         },
         "gas": {
           "state": "ok",
-          "ms": 7456,
+          "ms": 4727,
           "detail": "v1"
         },
         "data": {
           "state": "ok",
           "ms": null,
-          "detail": "sheet API로그 · rows 7687 · sheets 19"
+          "detail": "sheet API로그 · rows 7770 · sheets 19"
         }
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -53,7 +53,7 @@
       "stages": {
         "pages": {
           "state": "ok",
-          "ms": 190,
+          "ms": 352,
           "detail": "HTTP 200"
         },
         "gas": {
@@ -69,7 +69,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -85,7 +85,7 @@
       "stages": {
         "pages": {
           "state": "ok",
-          "ms": 345,
+          "ms": 357,
           "detail": "HTTP 200"
         },
         "gas": {
@@ -101,7 +101,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -117,7 +117,7 @@
       "stages": {
         "pages": {
           "state": "ok",
-          "ms": 174,
+          "ms": 164,
           "detail": "HTTP 200"
         },
         "gas": {
@@ -133,7 +133,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -149,7 +149,7 @@
       "stages": {
         "pages": {
           "state": "ok",
-          "ms": 150,
+          "ms": 182,
           "detail": "HTTP 200"
         },
         "gas": {
@@ -165,7 +165,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -184,7 +184,7 @@
         },
         "gas": {
           "state": "ok",
-          "ms": 2191,
+          "ms": 2810,
           "detail": "v1"
         },
         "data": {
@@ -195,7 +195,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -211,12 +211,12 @@
       "stages": {
         "pages": {
           "state": "ok",
-          "ms": 97,
+          "ms": 95,
           "detail": "HTTP 200"
         },
         "gas": {
           "state": "ok",
-          "ms": 4957,
+          "ms": 4004,
           "detail": "v1"
         },
         "data": {
@@ -227,7 +227,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -246,7 +246,7 @@
         },
         "gas": {
           "state": "ok",
-          "ms": 2828,
+          "ms": 4604,
           "detail": "v1"
         },
         "data": {
@@ -257,7 +257,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -276,7 +276,7 @@
         },
         "gas": {
           "state": "ok",
-          "ms": 5209,
+          "ms": 2877,
           "detail": "v1"
         },
         "data": {
@@ -287,7 +287,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     },
@@ -303,12 +303,12 @@
       "stages": {
         "pages": {
           "state": "ok",
-          "ms": 91,
+          "ms": 97,
           "detail": "HTTP 200"
         },
         "gas": {
           "state": "ok",
-          "ms": 4073,
+          "ms": 3849,
           "detail": "v1"
         },
         "data": {
@@ -319,7 +319,7 @@
       },
       "overall": "ok",
       "streak": 0,
-      "lastOkAt": "2026-12-29T04:07:52.919Z",
+      "lastOkAt": "2026-12-29T15:42:12.460Z",
       "firstFailAt": null,
       "reason": ""
     }
